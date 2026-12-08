@@ -166,7 +166,7 @@ def hero() -> None:
 
     # chips, laid out right-to-left
     x = right
-    for text, accent in (("آماده همکاری و پروژه جدید", True), ("تهران، ایران", False),
+    for text, accent in (("آمادهٔ همکاری و پروژهٔ جدید", True), ("تهران، ایران", False),
                          ("Rust · Python · React", False)):
         w = text_width(text, "medium", 17) + 46
         markup, _ = chip(x - w, 284, text, accent=accent)
