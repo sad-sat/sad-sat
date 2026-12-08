@@ -98,13 +98,10 @@ def text_width(text: str, kind: str, size: float, tracking: float = 0.0) -> floa
     return shape(text, kind, size, tracking)[1]
 
 
-def avatar_data_uri(size: int = 420) -> str:
-    src = Image.open(SRC / "assets/images/my-avatar.jpg").convert("RGB")
-    src.thumbnail((size, size), Image.LANCZOS)
-    side = min(src.size)
-    left = (src.width - side) // 2
-    top = (src.height - side) // 2
-    src = src.crop((left, top, left + side, top + side))
+def avatar_data_uri() -> str:
+    """The cut-out cartoon, pre-flattened on the README ink so the circle has no white box."""
+    src = Image.open(Path("/home/sadra/github-profile/assets/avatar-dark.jpg")).convert("RGB")
+    src.thumbnail((460, 460), Image.LANCZOS)
     buf = io.BytesIO()
     src.save(buf, "JPEG", quality=88, optimize=True)
     return "data:image/jpeg;base64," + base64.b64encode(buf.getvalue()).decode()
