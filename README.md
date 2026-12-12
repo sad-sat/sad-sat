@@ -1,10 +1,10 @@
 <div align="center">
-  <img src="assets/hero.svg" width="100%" alt="صدرا سطوت — توسعه‌دهنده محصول و زیرساخت" />
+  <img src="assets/hero.svg" width="100%" alt="صدرا سطوت، توسعه‌دهنده محصول و زیرساخت" />
 </div>
 
 <div dir="rtl" align="right">
 
-### سلام 👋 من صدراام
+### سلام 👋 من صدرا هستم
 
 زیرساخت و محصول را طوری می‌سازم که آدم‌ها بدون آموزش بتوانند از آن استفاده کنند: از یک پنل
 میکروتیک که ۳۰۰ کاربر را روی یک روتر مدیریت می‌کند تا پلتفرمی که انبار خالی را به انباردار
@@ -12,8 +12,8 @@
 
 - 🔭 الان روی **[بسپار](https://bsepar.ir)** و **wgmik** (پنل حسابداری WireGuard برای RouterOS v7) کار می‌کنم
 - 🦀 سرویس‌های خودمیزبان را با **Rust** و **Python** می‌سازم؛ رابط کاربری با **React**
-- 🧪 باور دارم هر سرویس باید روی سخت‌افزار خود آدم بالا بیاید — کانتینر، ترافیک، TLS، همه‌چیز
-- 📍 تهران، ایران — **آماده همکاری و پروژه جدید**
+- 🧪 باور دارم هر سرویس باید روی سخت‌افزار خود آدم بالا بیاید: کانتینر، ترافیک، TLS، همه‌چیز
+- 📍 تهران، ایران · **آمادهٔ همکاری و پروژهٔ جدید**
 - 🌐 پورتفولیوی کامل: **[vcard.sadsat.ir](https://vcard.sadsat.ir)**
 
 </div>
@@ -32,13 +32,13 @@
   <tr>
     <td width="50%" valign="top">
       <a href="https://bsepar.ir"><img src="assets/projects/bsepar.jpg" width="100%" alt="بسپار" /></a>
-      <h3>بسپار — <a href="https://bsepar.ir">bsepar.ir</a></h3>
-      <p>پلتفرم اجاره انبار، سوله و سردخانه. جست‌وجو، فیلتر و درخواست بازدید، با پنل مدیریت کامل.</p>
+      <h3>بسپار (<a href="https://bsepar.ir">bsepar.ir</a>)</h3>
+      <p>پلتفرم اجارهٔ انبار، سوله و سردخانه. جست‌وجو، فیلتر و درخواست بازدید، با پنل مدیریت کامل.</p>
       <p><code>Next.js</code> <code>TypeScript</code> <code>SEO</code></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://barber.sadsat.ir"><img src="assets/projects/salmony.jpg" width="100%" alt="رویس کلاب" /></a>
-      <h3>رویس کلاب — <a href="https://barber.sadsat.ir">barber.sadsat.ir</a></h3>
+      <h3>رویس کلاب (<a href="https://barber.sadsat.ir">barber.sadsat.ir</a>)</h3>
       <p>رزرو و مدیریت سالن زیبایی: تقویم نوبت، سرویس‌ها، پرسنل و پرداخت.</p>
       <p><code>React</code> <code>Rust</code> <code>Three.js</code></p>
     </td>
@@ -46,13 +46,13 @@
   <tr>
     <td width="50%" valign="top">
       <a href="https://vcard.sadsat.ir"><img src="assets/projects/vcard.jpg" width="100%" alt="پورتفولیو" /></a>
-      <h3>پورتفولیو — <a href="https://vcard.sadsat.ir">vcard.sadsat.ir</a></h3>
+      <h3>پورتفولیو (<a href="https://vcard.sadsat.ir">vcard.sadsat.ir</a>)</h3>
       <p>نسخه فارسی و راست‌به‌چپ تم vCard، سرو‌شده از سرور خودم با یک سرور استاتیک Rust و TLS.</p>
       <p><code>Rust</code> <code>Docker</code> <code>RouterOS</code></p>
     </td>
     <td width="50%" valign="top">
       <img src="assets/projects/wgmik.jpg" width="100%" alt="wgmik" />
-      <h3>wgmik — پنل WireGuard برای میکروتیک</h3>
+      <h3>پنل WireGuard برای میکروتیک (wgmik)</h3>
       <p>حسابداری مصرف، مدیریت همتاها و همگام‌سازی صف‌ها روی RouterOS v7 با API.</p>
       <p><code>Python</code> <code>FastAPI</code> <code>React</code></p>
     </td>
@@ -61,10 +61,10 @@
 
 ## 🧩 متن‌باز
 
-- **[Film_offline_Iran](https://github.com/sad-sat/Film_offline_Iran)** — کاتالوگ و جست‌وجوی آفلاین فیلم و سریال فارسی برای شرایط کم‌اینترنت
-- **[wgmik-server](https://github.com/sad-sat/wgmik-server)** — موتور مدیریت WireGuard برای میکروتیک (فورک با توسعه)
-- **[netbox-floorplan-plugin](https://github.com/sad-sat/netbox-floorplan-plugin)** — نقشه طبقه، جای رک و سایت در NetBox (فورک با توسعه)
-- **[pingtunnel_rust](https://github.com/sad-sat/pingtunnel_rust)** — تونل ICMP برای عبور TCP/UDP و SOCKS5 (فورک با توسعه)
+- کاتالوگ و جست‌وجوی آفلاین فیلم و سریال فارسی، برای اینترنت کم‌سرعت: **[Film_offline_Iran](https://github.com/sad-sat/Film_offline_Iran)**
+- موتور مدیریت WireGuard برای میکروتیک، فورک با توسعه: **[wgmik-server](https://github.com/sad-sat/wgmik-server)**
+- نقشهٔ طبقه، جای رک و سایت در NetBox، فورک با توسعه: **[netbox-floorplan-plugin](https://github.com/sad-sat/netbox-floorplan-plugin)**
+- تونل ICMP برای عبور TCP/UDP و SOCKS5، فورک با توسعه: **[pingtunnel_rust](https://github.com/sad-sat/pingtunnel_rust)**
 
 ## 🧰 ابزارها
 
