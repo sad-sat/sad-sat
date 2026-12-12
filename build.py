@@ -126,7 +126,7 @@ def hero() -> None:
 
     out = [
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" '
-        f'role="img" aria-label="صدرا سطوت — توسعه‌دهنده محصول و زیرساخت">',
+        f'role="img" aria-label="صدرا سطوت، توسعه‌دهنده محصول و زیرساخت">',
         "<defs>",
         '<radialGradient id="glow" cx="18%" cy="26%" r="72%">'
         f'<stop offset="0%" stop-color="{GOLD}" stop-opacity="0.20"/>'
